@@ -29,7 +29,7 @@ Savunma ve saldırı güvenliği ile modern yazılım geliştirme alanlarında b
 <tr>
 <td width="50%">
 
-### 🛡️ Siber Güvenlik
+### Siber Güvenlik
 - CTF (Capture The Flag) yarışmaları
 - Penetrasyon testi 
 - Ağ & sistem güvenliği
@@ -38,10 +38,10 @@ Savunma ve saldırı güvenliği ile modern yazılım geliştirme alanlarında b
 </td>
 <td width="50%">
 
-### 💻 Yazılım Geliştirme
+### Yazılım Geliştirme
 - Sistem programlama (Rust / Typescript / Python)
 - Web uygulamaları geliştirme
-- Otomasyon & scripting (Python / Go)
+- Otomasyon & scripting
 - Açık kaynak projeler
 - Araç & exploit geliştirme
 
@@ -52,10 +52,9 @@ Savunma ve saldırı güvenliği ile modern yazılım geliştirme alanlarında b
 
 ## Etkinlikler & Yarışmalar
 
-- **CTF Yarışmaları** — TryHackMe, Hack The Box, PicoCTF ve yerli platformlar
-- **TÜBİTAK Projeleri** — Yazılım ve Siber güvenlik kategorileri
-- **Açık Kaynak Katkıları** — Topluluk projeleri & GitHub
-- **Okul İçi Atölye** — Ağ analizi, web güvenliği, tersine mühendislik
+- **TÜBİTAK Projeleri**  
+- **Açık Kaynak Katkıları** 
+- **Okul İçi Atölye**
 
 <br/>
 
