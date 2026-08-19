@@ -23,7 +23,7 @@ Savunma ve saldırı güvenliği ile modern yazılım geliştirme alanlarında b
 
 <br/>
 
-## 🔍 Odak Alanlarımız
+## Odak Alanlarımız
 
 <table>
 <tr>
